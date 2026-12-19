@@ -4,19 +4,19 @@
     "url": "https://dome-1.onrender.com",
     "icon": "https://icons.duckduckgo.com/ip3/dome-1.onrender.com.ico",
     "slug": "dome",
-    "status": "down",
-    "uptime": "98.89%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.92%",
-    "uptimeYear": "98.40%",
-    "time": 8144,
-    "timeDay": 11602,
-    "timeWeek": 24863,
-    "timeMonth": 25522,
-    "timeYear": 10528,
+    "status": "up",
+    "uptime": "98.85%",
+    "uptimeDay": "73.17%",
+    "uptimeWeek": "96.17%",
+    "uptimeMonth": "98.04%",
+    "uptimeYear": "98.34%",
+    "time": 8150,
+    "timeDay": 1854,
+    "timeWeek": 20425,
+    "timeMonth": 24178,
+    "timeYear": 10517,
     "dailyMinutesDown": {
-      "2026-02-26": 135,
+      "2026-02-26": 41,
       "2026-02-27": 50,
       "2026-02-28": 30,
       "2026-03-01": 28,
@@ -60,7 +60,9 @@
       "2026-06-16": 329,
       "2026-08-20": 60,
       "2026-10-14": 181,
-      "2026-12-10": 471
+      "2026-12-10": 471,
+      "2026-12-19": 119,
+      "2026-12-18": 268
     }
   }
 ]
